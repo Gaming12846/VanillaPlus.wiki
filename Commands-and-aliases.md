@@ -7,4 +7,4 @@ This page shows all commands, including with a detailed description of what ever
 
 ## Aliases
 
-- **/vanillaplus ** : [ /vanilla+ ]
+- **/vanillaplus** : [ /vanilla+ ]
