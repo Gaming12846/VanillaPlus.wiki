@@ -18,7 +18,7 @@ Permissions can be found [here](https://github.com/Gaming12846/VanillaPlus/wiki/
 
 - Always create or update your configuration when you update the plugin.
 - The plugin collects anonymous statistics if you do not deactivate them. To see the statistics,
-  visit [bStats](https://bstats.org/plugin/bukkit/Vanilla Plus).
+  visit [bStats](https://bstats.org/plugin/bukkit/Vanilla%20Plus).
 
 ## Do you need help, have found an bug or you have any suggestions?
 
